@@ -48,4 +48,4 @@ ChatGPT ile planlama, Python kodu ve hata ayıklama, kaynak kontrolü, bilimsel 
 
 ## Sunum videosu
 
-**Video bağlantısı** Sonradan eklenecek. Video yüklendikten sonra Google Drive paylaşımı “Bağlantıya sahip olan herkes görüntüleyebilir” olarak ayarlanacaktır.
+[**Video bağlantısı** Sonradan eklenecek. Video yüklendikten sonra Google Drive paylaşımı “Bağlantıya sahip olan herkes görüntüleyebilir” olarak ayarlanacaktır.](https://drive.google.com/file/d/1EP059rfyBfWANf7B68MhVcqnLSMlI2lQ/view?usp=sharing)
